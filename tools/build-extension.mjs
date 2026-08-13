@@ -23,6 +23,8 @@ const dest = join(root, "extension", "app");
 await rm(dest, { recursive: true, force: true });
 await mkdir(dest, { recursive: true });
 await cp(join(src, "index.html"), join(dest, "index.html"));
+// The favicon index.html links; without it the panel logs a 404.
+await cp(join(src, "icon-128.png"), join(dest, "icon-128.png"));
 await cp(join(src, "src"), join(dest, "src"), { recursive: true });
 
 // ---- strip anything that only exists for the web build --------------------- //
