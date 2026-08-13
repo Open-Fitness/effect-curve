@@ -28,4 +28,4 @@ HONESTY
 
 These are illustrative estimates built from published population figures, and the model says so on every curve. Real people vary enormously — by genetics, liver function, what else they are taking, and how long they have been taking it. Effect Curve is not a dosing tool, not a clinical tool, and not a substitute for a professional. It is a way to see the shape of a day.
 
-Open source: github.com/cerushdope/effect-curve
+Open source: github.com/Open-Fitness/effect-curve

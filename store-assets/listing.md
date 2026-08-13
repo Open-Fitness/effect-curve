@@ -49,7 +49,11 @@ Nothing is sold, shared, or used for any purpose unrelated to the single purpose
 Dashboard checkboxes: tick "I do not collect or use user data" and leave every data-type box empty.
 
 ## Privacy policy URL
-https://cerushdope.github.io/effect-curve/privacy.html
+https://effect-curve.netlify.app/privacy.html
+
+(The policy is served by Netlify from `frontend/privacy.html` — a copy of the
+root `privacy.html`, because Netlify's publish directory is `frontend/`. Keep
+the two in sync if the policy changes.)
 
 ## Assets in out/
 | File | Slot | Size |

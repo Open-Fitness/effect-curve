@@ -17,7 +17,7 @@ import path from "node:path";
 import { Readable } from "node:stream";
 
 export const USER_AGENT =
-  "EffectCurve-Ingest/1.0 (https://github.com/cerushdope/effect-curve; personal wellness project)";
+  "EffectCurve-Ingest/1.0 (https://github.com/Open-Fitness/effect-curve; personal wellness project)";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
